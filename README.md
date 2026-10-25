@@ -1,5 +1,7 @@
 # Stock Market Analyzer
 
+![Dashboard Screenshot](image.png)
+
 A Stock Market Analyzer Dashboard built using Python and Streamlit.
 
 ## Features
